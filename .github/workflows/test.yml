@@ -26,8 +26,9 @@ jobs:
         with:
           python-version: "3.14"
 
+      # Runtime requirements come from manifest.json, the pin Home Assistant installs.
       - name: Install dependencies
-        run: pip install -r requirements_test.txt
+        run: jq -r '.requirements[]' custom_components/aeraforhome/manifest.json | xargs pip install -r requirements_test.txt
 
       - name: Run tests
         run: pytest
