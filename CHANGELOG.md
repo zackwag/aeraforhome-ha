@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.10](https://github.com/zackwag/aeraforhome-ha/compare/v1.2.9...v1.2.10) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** bump aeraforhome from 0.2.5 to 0.4.2 ([#50](https://github.com/zackwag/aeraforhome-ha/issues/50)) ([4ad19e7](https://github.com/zackwag/aeraforhome-ha/commit/4ad19e7a94dd11f3fd6d2577059b1fb3dd50e12e))
+
 ## [1.2.9](https://github.com/zackwag/aeraforhome-ha/compare/v1.2.8...v1.2.9) (2026-11-18)
 
 
