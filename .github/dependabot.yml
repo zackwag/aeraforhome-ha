@@ -20,6 +20,9 @@ updates:
     ignore:
       - dependency-name: "pytest"
       - dependency-name: "pytest-asyncio"
+      # Remove along with the habluetooth pin in requirements_test.txt.
+      - dependency-name: "habluetooth"
+        versions: [">=10"]
     commit-message:
       prefix: "build"
       include: "scope"
